@@ -1,0 +1,2 @@
+# PrivacyPolicy
+Pliticas de privacidad
